@@ -8,7 +8,7 @@ The projects focus on **REST API testing**, backend validation, and real-world Q
 
 ## 📌 QA Projects
 
-### 🔹 1. Manual QA API Testing – DummyJSON
+### 🔹 1. Manual QA API Testing – DummyJSON (Public REST API)
 **Tools:** Postman, REST API  
 **Type:** Manual API Testing
 
@@ -31,7 +31,8 @@ https://github.com/eliz-ana/qa-api-testing-dummyjson
 - Shared as an introductory QA exercise
 
 🔗 **Reference:**  
-(LinkedIn post or document link)
+
+https://drive.google.com/drive/folders/1PzaNund8EDX5M_Ul_UCyDQ94TxjLN_eT?usp=drive_link
 
 ---
 
