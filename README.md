@@ -54,5 +54,5 @@ I am transitioning into a **QA Junior / QA Manual / QA API Testing** role, with 
 
 ---
 
-📎 **LinkedIn:** https://www.linkedin.com/in/tu-link  
+📎 **LinkedIn:** https://www.linkedin.com/in/ana-salas-60071717
 📎 **GitHub:** https://github.com/eliz-ana
